@@ -7,3 +7,7 @@ Annoyance with the "Bank Marketing" csv file, seems to be stuck with the name "b
 Worked to set the up the "Bank Marketing" csv file same as "Wholesale customers" csv file where it loads in.
 Commented for the class format.
 Checked for missing data using ".isna().sum()" on both data files, they both returned charts full of 0s assuring me no data is missing.
+Week 2
+Narrowed both cvs files to contain target and feature variables only. The cluster data needs no target variable.
+Worked by using .map(type).value_counts() on both data files, ensuring what needs to be categorical is categorical and what needs to be numerical is numerical.
+Created various cluster visualizations for the "Wholesale customers" data.
