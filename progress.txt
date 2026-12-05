@@ -17,3 +17,7 @@ Week 2 stuff I left to do on Week 3 cuz thanksgiving
 Created visualizations for the "Bank Marketing" data.
 
 Week 3
+Created Models for "Wholesale Customers" data with roughly 0.20 test and 0.80 training.
+Created Models for "Bank Marketing" datawith roughly 0.20 test and 0.80 training.
+Compared both data Models made.
+Cleaned up data and ensured all displays run properly.
