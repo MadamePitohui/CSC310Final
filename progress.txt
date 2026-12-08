@@ -21,3 +21,8 @@ Created Models for "Wholesale Customers" data with roughly 0.20 test and 0.80 tr
 Created Models for "Bank Marketing" datawith roughly 0.20 test and 0.80 training.
 Compared both data Models made.
 Cleaned up data and ensured all displays are visible in the way I want them.
+
+Week 4
+Added the finish of model evaluations
+created final visualizations
+Finished off interpretation of my findings
